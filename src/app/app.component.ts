@@ -1,12 +1,10 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { BarcodePreviewPrintComponent } from './barcode-preview-print.component';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.component.html',
-  styleUrl: './app.component.css'
+  standalone: true,
+  imports: [BarcodePreviewPrintComponent],
+  template: `<app-barcode-preview-print></app-barcode-preview-print>`
 })
-export class AppComponent {
-  title = 'barcode-tspl-print';
-}
+export class AppComponent {}
